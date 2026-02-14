@@ -8,7 +8,7 @@ const User = require('./models/User');
 const app = express();
 
 // Middleware
-app.use(cors({ origin: ['https://astroflow1.netlify.app/login'] }));
+app.use(cors({ origin: ['https://astroflow1.netlify.app'] }));
 app.use(express.json());
 
 // MongoDB Connection
