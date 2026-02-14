@@ -12,7 +12,7 @@ app.use(cors({ origin: ['https://astroflow1.netlify.app/login'] }));
 app.use(express.json());
 
 // MongoDB Connection
-mongoose.connect(process.env.MONGODB_URI )
+mongoose.connect(process.env.MONGO_URI )
   .then(() => console.log('✅ MongoDB Connected'))
   .catch(err => {
     console.log('❌ MongoDB Error:', err);
