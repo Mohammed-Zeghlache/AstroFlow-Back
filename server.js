@@ -75,6 +75,11 @@ app.post('/api/signup', async (req, res) => {
   }
 });
 
+app.get('/', (req, res) => {
+  res.send('🚀 Backend is running!');
+});
+
+
 // LOGIN ROUTE
 app.post('/api/login', async (req, res) => {
   try {
